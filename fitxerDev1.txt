@@ -1,1 +1,18 @@
-﻿dev 1
+﻿Linia 1: escrita per Fahd
+Linia 2: escrita per Fahd
+
+
+Linia 3: igual per als dos
+
+
+Linia 4: escrita per Fahd
+Linia 5: escrita per Fahd
+Linia 6: escrita per Fahd
+
+
+Linia 7: igual per als dos
+
+
+Linia 8: escrita per Fahd
+Linia 9: escrita per Fahd
+Linia 10: escrita per Fahd
