@@ -5,9 +5,9 @@ Linia 2 Pep
 Linia 3: igual per als dos
 
 
-Linia 4 Pep
-Linia 5 Pep
-Linia 6 Pep
+Linia 4: escrita per Fahd
+Linia 5: escrita per Fahd
+Linia 6: escrita per Fahd
 
 
 Linia 7: igual per als dos
@@ -16,3 +16,6 @@ Linia 7: igual per als dos
 Linia 8 Pep
 Linia 9 Pep
 Linia 10 Pep
+Linia 8: escrita per Fahd
+Linia 9: escrita per Fahd
+Linia 10: escrita per Fahd
