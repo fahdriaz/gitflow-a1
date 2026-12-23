@@ -1,1 +1,10 @@
-﻿dev 1
+﻿Linia 1 Pep
+Linia 2 Pep
+[ENGANYXA AQUI LA LINIA 3 EXACTA D'EN FAHD]
+Linia 4 Pep
+Linia 5 Pep
+Linia 6 Pep
+[ENGANYXA AQUI LA LINIA 7 EXACTA D'EN FAHD]
+Linia 8 Pep
+Linia 9 Pep
+Linia 10 Pep
